@@ -1,4 +1,4 @@
-```json
+```
 {
    tokens: {
       // Main Token (ex: Nz...)
@@ -47,8 +47,8 @@
          'claimed',
          'I won claim :c'
       ],
-      // How long to wait to DM (in seconds) suggested 40 seconds
-      dmDelay: 40,
+      // How long to wait to DM (in seconds)
+      dmDelay: 5,
       // Blacklisted words for giveaway prizes
       blacklistedWords: [
          'bot',
